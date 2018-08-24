@@ -1,5 +1,3 @@
-Welcome to the go-trader wiki!
-
 Some performance numbers..
 
 on a single iMac core i7 (4 cores, 8 hyper-threaded) running the exchange:
