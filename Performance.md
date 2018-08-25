@@ -1,6 +1,6 @@
 Some performance numbers..
 
-on a single iMac core i7 (4 cores, 8 hyper-threaded) running the exchange:
+on a single iMac core i7 (4 cores, 8 hyper-threaded) running the exchange with clients on same machine, so no physical network transmission)
 
 **with a single market maker client**
 
